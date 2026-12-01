@@ -46,17 +46,17 @@
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@nestjs/cli": "12.0.15",
-    "@nestjs/testing": "12.6.0",
+    "@nestjs/testing": "12.6.3",
     "@swc/core": "1.16.22",
     "@testcontainers/postgresql": "12.2.2",
     "@testcontainers/redis": "12.2.2",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@types/pg": "8.23.1",
     "@types/supertest": "7.2.1",
-    "@vitest/coverage-v8": "5.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "drizzle-kit": "0.31.11",
-    "eslint": "10.15.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
     "globals": "17.14.0",
     "prettier": "3.10.1",
     "supertest": "7.3.2",
@@ -64,7 +64,7 @@
     "typescript": "6.0.3",
     "typescript-eslint": "8.74.0",
     "unplugin-swc": "2.0.0",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "type": "module"
 }
