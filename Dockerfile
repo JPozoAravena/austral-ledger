@@ -1,4 +1,4 @@
-FROM node:26.13.1-alpine AS deps
+FROM node:26.14.0-alpine AS deps
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --ignore-scripts
@@ -8,7 +8,7 @@ COPY tsconfig.json tsconfig.build.json nest-cli.json ./
 COPY src ./src
 RUN npm run build && npm prune --omit=dev
 
-FROM node:26.13.1-alpine AS runtime
+FROM node:26.14.0-alpine AS runtime
 ENV NODE_ENV=production
 WORKDIR /app
 # Base image packages lag behind Alpine security fixes (OpenSSL CVEs flagged by Trivy).
